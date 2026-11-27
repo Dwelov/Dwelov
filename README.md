@@ -4,7 +4,7 @@
   <img src="https://www.gitskins.com/api/section/hero?username=dwelov&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F196819700%3Fu%3D5084dcb17cc23283c3f78096c390b7b712cfc782%26v%3D4" alt="dwelov hero visual" />
 </p>
 
-**Siraj Ahmed** · AIfull-stack engineer
+**Siraj Ahmed** · AI engineer
 
 ## Operating principles
 
