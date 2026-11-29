@@ -36,7 +36,7 @@ I am Siraj Ahmed, and currently I am in my third semester at the University of G
 - **[green-electronics](https://github.com/Dwelov/green-electronics)** — Featured public work · ⭐ 0
 - **[client1](https://github.com/Dwelov/client1)** — Featured public work · ⭐ 0
 - **[docco](https://github.com/Dwelov/docco)** — a simple tool that i am creating just for dataset not be rejected by mam. · ⭐ 0
-- **[professionalportfolio](https://github.com/Dwelov/professionalportfolio)** — Hi I am Siraj  · ⭐ 0
+
 
 ## Platform toolkit
 
