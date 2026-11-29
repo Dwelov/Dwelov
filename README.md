@@ -10,8 +10,7 @@
 
 <pre><code>ROLE        = AI full-stack engineer
 LOCATION    = remote
-PUBLIC_REPOS = 20
-COMMUNITY   = 3 followers</code></pre>
+</pre>
 
 Hi Everyone!
 I am Siraj Ahmed, and currently I am in my third semester at the University of Gujrat, pursuing my degree in the CS department.
