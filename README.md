@@ -15,8 +15,6 @@ LOCATION    = remote
 Hi Everyone!
 I am Siraj Ahmed, and currently I am in my third semester at the University of Gujrat, pursuing my degree in the CS department.
 
-## Uptime in motion
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=dwelov&theme=github-dark" alt="dwelov contribution activity" />
 </p>
