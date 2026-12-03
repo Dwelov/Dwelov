@@ -8,8 +8,7 @@
 
 ## Operating principles
 
-<pre><code>ROLE        = AI full-stack engineer
-LOCATION    = remote
+<pre><code>ROLE   = AI full-stack engineer
 </pre>
 
 Hi Everyone!
